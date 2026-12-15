@@ -2,7 +2,7 @@ FROM alpine:3.25
 # renovate: datasource=repology depName=alpine_3_25/bash versioning=maven
 ARG BASH_VERSION="5.3.9-r2"
 # renovate: datasource=repology depName=alpine_3_25/curl versioning=maven
-ARG CURL_VERSION="8.23.0-r0"
+ARG CURL_VERSION="8.24.0-r0"
 
 RUN apk add bash=${BASH_VERSION} curl=${CURL_VERSION} && \
     apk list --installed | grep "bash-${BASH_VERSION}" && \
